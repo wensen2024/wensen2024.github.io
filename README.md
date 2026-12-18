@@ -1,3 +1,10 @@
+
+> 🚀 **72-Hour AI Cash Sprint · Instant Access & Fast-Cash Checkout**
+> - **DeepAlpha Pro AI Quant Terminal**: [https://www.yingzhiliang.space](https://www.yingzhiliang.space) (¥69 / $9.99 7-Day Trial · 20%~30% Affiliate Comm)
+> - **CiteForge AI GEO Scanner**: [https://www.wensen.space](https://www.wensen.space) (Free AI-citability scan · $9 / ¥68 Fix Pack)
+> - **Fast-Cash Storefront**: [https://wensen2024.github.io/store.html](https://wensen2024.github.io/store.html) (Alipay QR / PayPal / Polygon USDC)
+> - **Direct Founder VIP / Private Deployment**: WeChat `121126652` | Email `121126652@qq.com`
+
 # 盈指量科技 GEO 站点与完整交付包
 
 本仓库把静态站点部署在 GitHub Pages 根目录，并保留原交付中的文章、标签数据和生成脚本。仓库名按当前 GitHub 账号 `wensen2024` 配置为 `wensen2024.github.io`，预期站点地址：<https://wensen2024.github.io>。
